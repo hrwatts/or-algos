@@ -1,0 +1,93 @@
+{
+  "schema_version": 2,
+  "manifest_format": "compact-v2",
+  "repository": "hrwatts/or-algos",
+  "logical_date": "2026-12-18",
+  "result": "no_qualifying_material",
+  "generator": {
+    "name": "repository-steward",
+    "version": "0.3.0"
+  },
+  "base_sha": "b9d545b70c4e729e33abb7eecd017ea983ae4a42",
+  "configuration_sha256": "sha256:f7ea0c6b85d093a972fc1734b2c6d7887caf86d692896edca5e08c23db21f5aa",
+  "plan_sha256": "sha256:5f49dfaf3129c78ce729915a6fbca8b640e1270aca45415f50255b9175674655",
+  "files": [
+    {
+      "path": "research-updates/2026/2026-12-18.md",
+      "sha256": "sha256:62c4ff96b6b7b160f150abc7031dcaf070b06eef37a3ea1eabb0976f6d365b66",
+      "bytes": 331
+    },
+    {
+      "path": "research-updates/index.md",
+      "sha256": "sha256:342bb2efb4310e420e69a824b1cfec564b87350d8f40f92c251138daaff7eac4",
+      "bytes": 216
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "arxiv-or-algos",
+      "source_type": "arxiv",
+      "retrieved_at": "2026-12-18T12:38:37.988Z",
+      "request_sha256": "sha256:182279b23dfc280b3c69b79606923d7e49a8d8876401a0d51af33d718810833d",
+      "response_sha256": "sha256:7cebfaf4965e28dfd4b24fbe3defd84f2eea82d8a6233bc1e86f3b4bcaa81350",
+      "response_bytes": 93740
+    },
+    {
+      "source_id": "crossref-or-algos",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-18T12:38:40.359Z",
+      "request_sha256": "sha256:39223a554d9661721b3b60c5b954f35d593963b9520be88ef37a9ac7cd7b41f6",
+      "response_sha256": "sha256:e717e0f8821c3e252c21c16879d26e10f82eabc94f57f1efc86a142efdcabda8",
+      "response_bytes": 1353265
+    },
+    {
+      "source_id": "crossref-or-algos",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-18T12:38:43.404Z",
+      "request_sha256": "sha256:7f02ef5de481c5b0872d4fcc9a7e464276bfcfe9caba8600e01138e3fe907b16",
+      "response_sha256": "sha256:4ba8175fbadab723bc5bb0bdbcaa5383498882c7b050ed84859414a2b4cd36fa",
+      "response_bytes": 1457412
+    },
+    {
+      "source_id": "crossref-or-algos",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-18T12:38:47.294Z",
+      "request_sha256": "sha256:807b0b6db9f7d55481a89de74dc930b22479b2b3360a7fbdcfde5d9f74241779",
+      "response_sha256": "sha256:8d8909ccfde22ff50aa23455a452c9ba28ebdc6844ce4de212274949918dea39",
+      "response_bytes": 1615366
+    },
+    {
+      "source_id": "crossref-or-algos",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-18T12:38:50.597Z",
+      "request_sha256": "sha256:e437972d616e73c2f58eae0c8c2881550a758b5c1e6c547ce7a82fe622fb9c76",
+      "response_sha256": "sha256:0d2902c5e8134d80d462947a41d06eecf75bea441a87c0bda00cc893ae69f83e",
+      "response_bytes": 1424456
+    },
+    {
+      "source_id": "crossref-or-algos",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-18T12:38:53.522Z",
+      "request_sha256": "sha256:563f8fa4a4b22d45d4972c7ae355baacd42e5cbb0307c58a0cd87b207cbefb61",
+      "response_sha256": "sha256:c6d5b96ddbe23ba454e3c30c7e348332d83c72074755a500270aa52bf03af401",
+      "response_bytes": 1566547
+    }
+  ],
+  "selection": {
+    "evaluated": 541,
+    "accepted": 0,
+    "rejected": 541,
+    "rejected_by_reason": {
+      "older_than_maximum_age": 541
+    }
+  },
+  "accepted_items": [],
+  "evidence": {
+    "store": "repository-steward",
+    "plan_path": "2026-12-18/hrwatts-or-algos/plans/f7ea0c6b85d093a972fc1734b2c6d7887caf86d692896edca5e08c23db21f5aa/plan.json",
+    "snapshots_path": "2026-12-18/hrwatts-or-algos/snapshots",
+    "retained_snapshots": 6,
+    "retained_decisions": 541,
+    "content_sha256": "sha256:5f49dfaf3129c78ce729915a6fbca8b640e1270aca45415f50255b9175674655"
+  }
+}
